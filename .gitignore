@@ -1,0 +1,16 @@
+### Dependencias Node.js ###
+node_modules/
+npm-debug.log
+yarn-error.log
+
+go-api/bootstrap
+
+.env
+.env.*
+*.pem
+
+.DS_Store
+Thumbs.db
+
+.vscode/
+.idea/

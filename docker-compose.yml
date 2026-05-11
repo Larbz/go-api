@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  go-api:
+    build:
+      context: ./go-api
+    ports:
+      - "3000:3000"
+    environment:
+      - NODE_API_URL=http://node-api:8000
+    depends_on:
+      - node-api
+
+  node-api:
+    build:
+      context: ./node-api
+    ports:
+      - "8000:8000"
